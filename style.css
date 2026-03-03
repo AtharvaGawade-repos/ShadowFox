@@ -1,0 +1,94 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0b1f4b;
+    color: white;
+}
+
+header {
+    background: #041a3b;
+    padding: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+    background: linear-gradient(45deg, #0b1f4b, #123c8c);
+}
+
+section {
+    padding: 50px 20px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #123c8c;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+footer {
+    background: #041a3b;
+    text-align: center;
+    padding: 15px;
+}
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+    margin-bottom: 10px;
+}
+
+.logo-card img {
+    width: 50%;
+    height: 450px;
+}
+
+.merch-card {
+    background: #123c8c;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+    transition: transform 0.3s;
+    height: 50px;
+}
+
+.mainLogo {
+    transition: transform 0.3s ease;
+}
+.mainLogo:hover {
+    transform: scale(1.05);
+}
+a {
+    color: white;
+}
+a:hover {
+    color: red;
+}
